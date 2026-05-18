@@ -23,7 +23,7 @@ export function Hero() {
         >
           <img 
             src="https://static.wixstatic.com/media/5090d3_f70111a025c94494949f2bb9eaa78ef3~mv2.png/v1/crop/x_0,y_25,w_931,h_641/fill/w_212,h_146,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1.png" 
-            alt="Caliber Luxury Logo" 
+            alt="Caliber Rentals Logo" 
             className="w-24 md:w-32 mx-auto mb-8 filter brightness-110"
           />
           <h2 className="text-gold-500 font-display italic text-lg md:text-xl mb-4 tracking-widest uppercase">

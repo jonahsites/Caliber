@@ -11,7 +11,7 @@ export function Footer({ onNavigate }: { onNavigate: (page: 'home' | 'fleet' | '
               <img 
                 src="https://static.wixstatic.com/media/5090d3_f70111a025c94494949f2bb9eaa78ef3~mv2.png/v1/crop/x_0,y_25,w_931,h_641/fill/w_212,h_146,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1.png" 
                 className="h-12 w-auto" 
-                alt="Caliber Luxury" 
+                alt="Caliber Rentals" 
               />
             </button>
             <p className="text-gray-500 leading-relaxed mb-8">
@@ -74,7 +74,7 @@ export function Footer({ onNavigate }: { onNavigate: (page: 'home' | 'fleet' | '
         </div>
 
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-gray-600 font-bold">
-          <div>© 2025 CALIBER LUXURY RENTAL. ALL RIGHTS RESERVED.</div>
+          <div>© 2025 CALIBER RENTALS. ALL RIGHTS RESERVED.</div>
           <div className="flex gap-8">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Cookies</a>

@@ -16,7 +16,7 @@ export function Navbar({ onNavigate }: { onNavigate: (page: 'home' | 'fleet' | '
           >
             <img 
               src="https://static.wixstatic.com/media/5090d3_f70111a025c94494949f2bb9eaa78ef3~mv2.png/v1/crop/x_0,y_25,w_931,h_641/fill/w_212,h_146,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1.png" 
-              alt="Caliber Luxury" 
+              alt="Caliber Rentals" 
               className="h-12 w-auto brightness-110 contrast-125"
             />
           </button>

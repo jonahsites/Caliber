@@ -630,8 +630,8 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'why-caliber-best-austin',
-    title: 'Why Caliber Luxury Rentals Is the Best Exotic & Luxury Car Rental in Austin, TX',
-    excerpt: 'In a city that moves at the speed of creativity and success, arriving in anything less than exceptional simply isn’t enough. At Caliber Luxury Rentals, we don’t just rent cars we curate unforgettable experiences on wheels.',
+    title: 'Why Caliber Rentals Is the Best Exotic & Luxury Car Rental in Austin, TX',
+    excerpt: 'In a city that moves at the speed of creativity and success, arriving in anything less than exceptional simply isn’t enough. At Caliber Rentals, we don’t just rent cars we curate unforgettable experiences on wheels.',
     date: 'Jan 25',
     readTime: '2 min read',
     image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80',
