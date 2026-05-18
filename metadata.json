@@ -1,0 +1,6 @@
+{
+  "name": "Caliber Luxury Rentals",
+  "description": "Exotic & luxury car rentals in Austin, TX. Elevate your drive with the best from our premier fleet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
